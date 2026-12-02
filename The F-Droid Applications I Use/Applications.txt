@@ -12,17 +12,17 @@ com.agatamessina.webinspector
 com.aicodix.assempix
 com.aicodix.shredpix
 com.android.geto
-com.android.vending
 com.androidvip.sysctlgui
 com.apk.editor
 com.Arturo254.opentune
-com.aurora.store
 com.awakeonlanmobile
+com.bnyro.clock
 com.bobek.compass
 com.buzbuz.smartautoclicker
 com.codedead.advancedportchecker
 com.codedead.deadhash
 com.craxiom.networksurvey
+com.dimowner.audiorecorder
 com.dosse.speedtest
 com.dp.logcatapp
 com.emanuelef.remote_capture
@@ -31,8 +31,6 @@ com.example.flutter_http_server
 com.github.digitallyrefined.androidipcamera
 com.github.warren_bank.airplay_client
 com.gitlab.mudlej.MjPdfReader
-com.google.android.gms
-com.google.android.gsf
 com.gtp.showapicturetoyourfriend
 com.iiordanov.freeaRDP
 com.iiordanov.freebVNC
@@ -53,6 +51,7 @@ com.pcapdroid.mitm
 com.samueljhuf.upnp_explorer
 com.sidhant.mahjong
 com.smartpack.kernelmanager
+com.sosauce.cutemusic
 com.surfaceocean.nexttraceroute
 com.tachibana.downloader
 com.tailscale.ipn
@@ -63,6 +62,7 @@ com.ventoid.app
 com.wirelessalien.zipxtract
 com.xyz.relativity.kineticespeedometer
 compress.joshattic.us
+cube.run
 de.storchp.fdroidbuildstatus
 dev.davidv.translator
 dev.imranr.obtainium.fdroid
@@ -86,13 +86,12 @@ lu.knaff.alain.saf_sftp
 marto.rtl_tcp_andro
 me.arianb.usb_hid_client
 me.biplobsd.rsm
-me.bmax.apatch
 me.proton.android.lumo
 me.river.nightbell
 me.zhanghai.android.files
-moe.shizuku.privileged.api
 net.millaguie.cosmovisor
 net.sunjiao.renamer
+net.youapps.calcyou
 om.sstvencoder
 org.billthefarmer.editor
 org.billthefarmer.scope
@@ -103,6 +102,7 @@ org.eu.exodus_privacy.exodusprivacy
 org.exbin.bined.editor.android
 org.fairscan.app
 org.fdroid.basic
+org.fossify.calendar
 org.jumascola.filmflip
 org.kaijinlab.usbdevinfo
 org.linphone
